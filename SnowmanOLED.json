@@ -1,7 +1,7 @@
 {
   "name": "Snowy Rain OLED",
   "description": "Snowy Rain, near-OLED dark, no chat background",
-  "version": "1.1",
+  "version": "1.2",
   "authors": [
     {
       "name": "Noctra",
@@ -50,7 +50,7 @@
       "#000000"
     ],
     "BG_BASE_SECONDARY": [
-      "#050607"
+      "#000000"
     ],
     "BG_BASE_TERTIARY": [
       "#101418"
@@ -137,10 +137,10 @@
       "#0C0F12"
     ],
     "CARD_PRIMARY_BG": [
-      "#101418"
+      "#0C0F12"
     ],
     "CARD_SECONDARY_BG": [
-      "#1E262E"
+      "#0C0F12"
     ],
     "EMBED_BACKGROUND": [
       "#101418"
@@ -411,6 +411,27 @@
     ],
     "CHANNEL_TEXT_AREA_PLACEHOLDER": [
       "#8A9DB3"
+    ],
+    "BACKGROUND_BASE_LOWEST": [
+      "#000000"
+    ],
+    "BACKGROUND_BASE_LOWER": [
+      "#000000"
+    ],
+    "BACKGROUND_BASE_LOW": [
+      "#000000"
+    ],
+    "BACKGROUND_SURFACE_HIGH": [
+      "#0C0F12"
+    ],
+    "BACKGROUND_SURFACE_HIGHER": [
+      "#0C0F12"
+    ],
+    "BACKGROUND_SURFACE_HIGHEST": [
+      "#0C0F12"
+    ],
+    "CARD_BACKGROUND_DEFAULT": [
+      "#0C0F12"
     ]
   },
   "rawColors": {
@@ -427,13 +448,13 @@
     "PRIMARY_430": "#8E9DAC",
     "PRIMARY_460": "#778CA4",
     "PRIMARY_500": "#6A7D92",
-    "PRIMARY_530": "#5C6F84",
-    "PRIMARY_560": "#1E262E",
-    "PRIMARY_600": "#1A2128",
-    "PRIMARY_630": "#161C22",
-    "PRIMARY_645": "#13181D",
-    "PRIMARY_660": "#101418",
-    "PRIMARY_700": "#0C0F12",
+    "PRIMARY_530": "#1A2128",
+    "PRIMARY_560": "#101418",
+    "PRIMARY_600": "#000000",
+    "PRIMARY_630": "#000000",
+    "PRIMARY_645": "#0C0F12",
+    "PRIMARY_660": "#0C0F12",
+    "PRIMARY_700": "#050607",
     "PRIMARY_730": "#080A0C",
     "PRIMARY_800": "#050607",
     "PRIMARY_900": "#000000",
@@ -543,13 +564,13 @@
     "PLUM_10": "#9FAEBC",
     "PLUM_11": "#8E9DAC",
     "PLUM_13": "#778CA4",
-    "PLUM_15": "#5C6F84",
-    "PLUM_16": "#1E262E",
-    "PLUM_17": "#1A2128",
-    "PLUM_18": "#161C22",
-    "PLUM_19": "#13181D",
-    "PLUM_20": "#101418",
-    "PLUM_21": "#0C0F12",
+    "PLUM_15": "#1A2128",
+    "PLUM_16": "#101418",
+    "PLUM_17": "#000000",
+    "PLUM_18": "#000000",
+    "PLUM_19": "#0C0F12",
+    "PLUM_20": "#0C0F12",
+    "PLUM_21": "#050607",
     "PLUM_22": "#080A0C",
     "PLUM_24": "#050607",
     "PLUM_25": "#000000",
